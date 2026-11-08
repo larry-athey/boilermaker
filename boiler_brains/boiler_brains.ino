@@ -281,6 +281,7 @@ void ConnectWiFi() { // Connect to WiFi network, must be WPA2-PSK, not WPA3
   if (Server) Server.end();
   WiFi.mode(WIFI_STA);
   WiFi.setSleep(false);
+  esp_wifi_set_ps(WIFI_PS_NONE);
   WiFi.setAutoReconnect(true);
   WiFi.persistent(true);
 
